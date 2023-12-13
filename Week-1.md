@@ -1,6 +1,6 @@
 ### Navigeer door Creative Coding week 1:
 * [Analyse](https://github.com/EmonaSantiago/17.CreativeCoding/wiki/Week-1#analyse-fase)
-* [Ontwerpen]()
+* [Ontwerpen](https://github.com/EmonaSantiago/17.CreativeCoding/wiki/Week-1#ontwerp-fase)
 * [Bouwen]()
 * [Testen]()
 
