@@ -21,4 +21,4 @@ Gelijk heb ik het beeld kunnen begrijpen. Ook ben ik gelijk gaan brainstromen ov
 ***
 
 
-## Ontwerpfase
+## Ontwerp Fase
