@@ -7,7 +7,7 @@
 
 ***
 
-## Analyse Fase
+## 📕Analyse Fase
 # Crazy pop-art transition
 Voor week 2 heb ik wat aantekeningen kunnen maken. 
 
@@ -21,5 +21,5 @@ Voor inspiratie beelden heb ik gekeken naar pinterest
 
 <img width="626" alt="Schermafbeelding 2023-12-14 om 13 11 46" src="https://github.com/EmonaSantiago/17.CreativeCoding/assets/90447045/0bf1d749-80dd-4e2a-90bd-efa260e4c3f2">
 
-## Ontwerp fase
+## 📕Ontwerp fase
 ### Schetsen 
