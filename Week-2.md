@@ -1,9 +1,9 @@
 ## Creative coding spike Composition
 ### Navigeer door Creative Coding week 2:
-* [Analyse]()
-* [Ontwerpen]()
-* [Bouwen]()
-* [Testen]()
+* [Analyse](https://github.com/EmonaSantiago/17.CreativeCoding/wiki/Week-2#analyse-fase)
+* [Ontwerpen](https://github.com/EmonaSantiago/17.CreativeCoding/wiki/Week-2#ontwerp-fase)
+* [Bouwen](https://github.com/EmonaSantiago/17.CreativeCoding/wiki/Week-2#bouwen--testen)
+* [Testen](https://github.com/EmonaSantiago/17.CreativeCoding/wiki/Week-2#bouwen--testen)
 
 ***
 
